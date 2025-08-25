@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
+
+:root {
+  --primaryColor: #be9c79;
+  --secondaryColor: #666666;
+  --darkColor: #333333;
+  --lightColor: #ffffff;
+  --regularFont: 1.6rem;
+  --headingFont: 2.5rem;
+  --ffPrimary: "Nunito Sans", serif;
+  --ffSecondary: "Merienda", serif;
+}
+
+body{
+  font-family: "Nunito Sans", serif;
+  color: #333333;
+}
+
+h1,h2{
+  font-family: "Merienda", serif;
+}
+
+.heroSection {
+  background: linear-gradient(90deg, white, transparent 70%), url('./assets/images/home-bg.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 16rem 0rem;
+}
+
+
+.btn-primary-custom {
+  background-color: var(--primaryColor);
+  color: var(--lightColor);
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--darkColor);
+  color: var(--lightColor);
+}
+
+
+.bg-primary-custom {
+  background-color: var(--primaryColor);
+}
+
+span{
+  color: var(--primaryColor);
+}
